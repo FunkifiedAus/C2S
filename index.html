@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>City2Surf Christchurch — Supplier Portal</title>
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <header class="site">
+      <h1>City2Surf Christchurch</h1>
+      <div class="sub">
+        Supplier Portal ·
+        <span data-event-year></span> ·
+        <span data-event-date></span>
+      </div>
+    </header>
+
+    <main>
+      <!-- ============ LOGIN VIEW ============ -->
+      <section id="login-view">
+        <div class="card">
+          <h2>Register as a supplier</h2>
+          <p class="muted">
+            Confirm your booking for City2Surf <span data-event-year></span>.
+            Enter the name and business we have on record — you'll then see your
+            booking details and a quick confirmation form.
+          </p>
+
+          <form id="login-form" novalidate>
+            <div class="field">
+              <label for="input-name">Your name</label>
+              <input id="input-name" type="text" autocomplete="name" required />
+            </div>
+            <div class="field">
+              <label for="input-business">Business</label>
+              <input id="input-business" type="text" autocomplete="organization" required />
+            </div>
+            <div class="actions">
+              <button type="submit" class="primary">Continue</button>
+            </div>
+            <p id="login-status" class="muted" aria-live="polite">Loading supplier records…</p>
+          </form>
+        </div>
+
+        <div class="card">
+          <h3>Need help?</h3>
+          <p class="muted">
+            If the portal can't find your booking, email
+            <span data-organiser-name></span> at
+            <span data-organiser-email></span>.
+          </p>
+        </div>
+      </section>
+
+      <!-- ============ DASHBOARD VIEW (populated by app.js) ============ -->
+      <section id="dashboard-view" hidden></section>
+    </main>
+
+    <footer class="site">
+      City2Surf Christchurch · Operations · v1
+    </footer>
+
+    <!-- PapaParse: CSV parser (small, no build step needed) -->
+    <script src="https://cdn.jsdelivr.net/npm/papaparse@5.4.1/papaparse.min.js"></script>
+
+    <script src="assets/js/config.js"></script>
+    <script src="assets/js/match.js"></script>
+    <script src="assets/js/sheets.js"></script>
+    <script src="assets/js/app.js"></script>
+  </body>
+</html>
