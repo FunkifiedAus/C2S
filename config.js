@@ -28,7 +28,7 @@ window.C2S_CONFIG = {
   // ---- Course map (Google MyMaps) ----
   // Open your MyMaps map → Share → embed on my site → copy the src URL
   // from the iframe code (the part after src=" up to the closing ").
-  courseMapEmbedUrl: "<iframe src="https://www.google.com/maps/d/embed?mid=15wDBoVtxxi3ctk_acCkxBB8Fd4cUIiM&ehbc=2E312F" width="640" height="480"></iframe>",
+  courseMapEmbedUrl: "https://www.google.com/maps/d/embed?mid=15wDBoVtxxi3ctk_acCkxBB8Fd4cUIiM&ehbc=2E312F",
 
   // ---- Matching tolerance (0–1, higher = stricter) ----
   matchThreshold: 0.55,
